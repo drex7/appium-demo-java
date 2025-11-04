@@ -1,4 +1,4 @@
-package org.appium.demo;
+package specs;
 
 // This sample code supports Appium Java client >=9
 // https://github.com/appium/java-client
@@ -28,7 +28,6 @@ public class UnitConversionTests {
 
     private FluentWait<WebDriver> wait;
 
-
     @BeforeClass
     public void setUp() {
         Capabilities options = new BaseOptions()
@@ -47,7 +46,7 @@ public class UnitConversionTests {
 
         wait = getFluentWait(10);
     }
-
+// *AutH3nt!c@t10n
     @Test
     public void sampleTest() {
         
